@@ -1,0 +1,79 @@
+version: "v0.4"
+project:
+  name: "Three Roles and One Bit — the 8/27 minimax value and sharp quartic stability"
+  description: >-
+    Each vertex independently draws one of three labels, and a symmetric Boolean
+    table defines an edge bit. Detection means that the XOR of all edge bits is one.
+    For n at least four, the uniform zero-sum rule and a four-cycle with isolated
+    vertices give a saddle point of value 8/27. For every table and every label
+    distribution (a,b,c), the four-cycle probability P satisfies
+    27 P + 4 ((a-b)^4 + (a-c)^4 + (b-c)^4) <= 8. The coefficient 4 is optimal.
+    This forces all optimal distributions to be uniform. Graphs are encoded by
+    distinguishing an edge and listing the remaining edges in three classes.
+  authors: ["Viktor Diakin"]
+  responsible_maintainers: ["Viktor Diakin"]
+  license: CC-BY-4.0
+sources:
+  - title: "Three Roles and One Bit: All Optimal Tables and Equality Graphs"
+    authors: ["Viktor Diakin"]
+    id: "https://hexagonmath.org/2611.00604v1"
+    type: paper
+    location: "Theorem 1, first two assertions"
+    relationship: formalizes
+    note: "The edge-shift proof and quantitative stability result were developed during the revision. The original paper proves the value and uniformity."
+    license: CC-BY-4.0
+    author_endorsement: participated
+classification:
+  arxiv: [math.CO, math.PR, cs.IT]
+  msc2020: ["05C35"]
+status:
+  scope: "Proof status covers Solution.lean. Challenge.lean is a separate statement specification with four intentional proof holes."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: Saddle.minimax
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+    - declaration: Saddle.stability
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+    - declaration: Saddle.rigidity
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+    - declaration: Saddle.bestConstant
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI GPT-6.3 Astra (Light)"]
+      framework: ChatGPT
+      tool_setup: "Initial lower and upper bounds in Lean 4.28.0."
+    - method: agent
+      models: ["OpenAI GPT-6.3 Astra (Extra High)"]
+      framework: ChatGPT
+      tool_setup: "Source audit, unified weighted model, quartic stability, sharpness and Lean 4.36.0 port. Integer coefficient checks in Python."
+    - method: agent
+      models: ["OpenAI GPT-6.1 Sol"]
+      framework: ChatGPT
+      tool_setup: "Final repository preparation and publication assistance. The reasoning setting was unavailable."
+  notes: "Model names and effort settings follow Viktor Diakin's record. Earlier AI contributions to the underlying paper are documented in the source and README."
+fidelity:
+  divergences: >-
+    Lean works with a distinguished edge and arbitrary lists of remaining edges.
+    The correspondence from ordinary graphs is explained in the README. The two
+    saddle inequalities give the minimax value without formalizing an extremum
+    operator. The table classification, full equality cases, second minimum and
+    event-log transfer are outside the scope of this development.
+review:
+  status: self-assessed
+  notes: "Local Lean kernel replay, separate con-ron check and finite Python checks. No independent human peer review is claimed."

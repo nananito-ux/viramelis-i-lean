@@ -1,0 +1,9 @@
+name = "VIRAMELIS"
+version = "2.0.0"
+defaultTargets = ["Solution"]
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"
