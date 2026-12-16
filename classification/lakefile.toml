@@ -1,0 +1,13 @@
+name = "viramelis-classification"
+version = "1.0.0"
+defaultTargets = ["Solution"]
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["ClassificationFinite", "QuadraticGF4", "WitnessExhaustion", "FourWitnesses", "GridInterpolation", "VertexDecomposition", "QuadraticFibers", "LabelSums", "AssignmentTrace", "NeighborHistogram", "EvenVertexBound", "CoordinateAveraging", "ArbitraryEvenVertex", "OriginalDegreeRestriction", "TensorMonomials", "GraphProbes", "MergeRigidity", "TwoCenterWeight", "TwoCenterCounts", "EvenEqualityClassification", "TwoCenterSecond", "HomogeneousWeight", "ResidualGap", "QuadraticRepresentations", "LowWeightShape", "AllGraphBound", "GraphResidual", "ResidualMixed", "OddEquality", "DegreeTwoSecond", "SquareFreePulse", "FourImpossible", "ExactSecond", "SharpExamples", "FiniteBridge", "TableExclusion", "IdentityFour", "EventLogs", "IdentityEquality", "LogPadding", "ExactLogs", "LogCorollaries", "PublishedSolution", "PublishedBridge", "FullArticle"]
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"

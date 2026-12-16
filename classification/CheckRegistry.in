@@ -1,0 +1,14 @@
+import Solution
+
+#print axioms ViramelisI.ClassificationRegistry.graph_equality_iff
+#print axioms ViramelisI.ClassificationRegistry.original_equality_iff
+#print axioms ViramelisI.ClassificationRegistry.original_second_lower
+#print axioms ViramelisI.ClassificationRegistry.original_second_equality_iff
+#print axioms ViramelisI.ClassificationRegistry.original_small_second_lower
+#print axioms ViramelisI.ClassificationRegistry.log_admissible_equality_iff
+#print axioms ViramelisI.ClassificationRegistry.log_original_second_iff
+#print axioms ViramelisI.ClassificationRegistry.log_original_second_lower
+#print axioms ViramelisI.ClassificationRegistry.log_original_small_second_lower
+#print axioms ViramelisI.ClassificationRegistry.log_k24_attains
+#print axioms ViramelisI.ClassificationRegistry.log_one_edge_attains
+#print axioms ViramelisI.ClassificationRegistry.exact_table_count

@@ -8,4 +8,12 @@ while IFS= read -r module; do
   printf 'Checking %s\n' "$module"
   "$LEAN" -o "$module.olean" "$module.lean"
 done < modules.txt
-"$LEAN" CheckAxioms.lean
+tmp=$(mktemp --suffix=.lean)
+trap 'rm -f "$tmp"' EXIT
+cp CheckAxioms.in "$tmp"
+"$LEAN" "$tmp"
+if [[ -f Solution.lean && -f CheckRegistry.in ]]; then
+  "$LEAN" -o Solution.olean Solution.lean
+  cp CheckRegistry.in "$tmp"
+  "$LEAN" "$tmp"
+fi

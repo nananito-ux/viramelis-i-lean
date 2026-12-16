@@ -1,0 +1,20 @@
+'ViramelisI.ClassificationRegistry.graph_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.ClassificationRegistry.original_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.ClassificationRegistry.original_second_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.ClassificationRegistry.original_second_equality_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ViramelisI.ClassificationRegistry.original_small_second_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ViramelisI.ClassificationRegistry.log_admissible_equality_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ViramelisI.ClassificationRegistry.log_original_second_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.ClassificationRegistry.log_original_second_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.ClassificationRegistry.log_original_small_second_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ViramelisI.ClassificationRegistry.log_k24_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.ClassificationRegistry.log_one_edge_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.ClassificationRegistry.exact_table_count' depends on axioms: [propext, Classical.choice, Quot.sound]

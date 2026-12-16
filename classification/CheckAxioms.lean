@@ -1,22 +1,4 @@
+module
 import FullArticle
 
-#print axioms ViramelisI.Quadratic.weighted_graph_upper_witness
-#print axioms ViramelisI.Quadratic.weighted_graph_lower_witness
-#print axioms ViramelisI.Quadratic.weighted_graph_full_classification
-#print axioms ViramelisI.Quadratic.winningMasks_count
-#print axioms ViramelisI.Quadratic.graph_equality_iff
-#print axioms ViramelisI.Quadratic.identity_equality_observed
-#print axioms ViramelisI.Quadratic.original_second_lower
-#print axioms ViramelisI.Quadratic.original_second_equality_iff
-#print axioms ViramelisI.Quadratic.original_small_second_lower
-#print axioms ViramelisI.Quadratic.k24_attains
-#print axioms ViramelisI.Quadratic.one_edge_attains_oneThird
-#print axioms ViramelisI.Quadratic.weighted_log_upper_witness
-#print axioms ViramelisI.Quadratic.weighted_log_lower_witness
-#print axioms ViramelisI.Quadratic.weighted_log_full_classification
-#print axioms ViramelisI.Quadratic.log_admissible_equality_iff
-#print axioms ViramelisI.Quadratic.log_original_second_lower
-#print axioms ViramelisI.Quadratic.log_original_second_iff
-#print axioms ViramelisI.Quadratic.log_original_small_second_lower
-#print axioms ViramelisI.Quadratic.log_k24_attains
-#print axioms ViramelisI.Quadratic.log_one_edge_attains
+/-! The executable audit is in CheckAxioms.in, run by check.sh. -/

@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ViramelisI.ClassificationRegistry.graph_equality_iff",
+    "ViramelisI.ClassificationRegistry.original_equality_iff",
+    "ViramelisI.ClassificationRegistry.original_second_lower",
+    "ViramelisI.ClassificationRegistry.original_second_equality_iff",
+    "ViramelisI.ClassificationRegistry.original_small_second_lower",
+    "ViramelisI.ClassificationRegistry.log_admissible_equality_iff",
+    "ViramelisI.ClassificationRegistry.log_original_second_iff",
+    "ViramelisI.ClassificationRegistry.log_original_second_lower",
+    "ViramelisI.ClassificationRegistry.log_original_small_second_lower",
+    "ViramelisI.ClassificationRegistry.log_k24_attains",
+    "ViramelisI.ClassificationRegistry.log_one_edge_attains",
+    "ViramelisI.ClassificationRegistry.exact_table_count"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

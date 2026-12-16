@@ -11,6 +11,9 @@ def labelTotal {n : Nat} (vs : List (Fin n)) (u : Fin n → C) (k : C) : K :=
 def tailVertices {n : Nat} (vs : List (Fin (n+1))) : List (Fin n) :=
   vs.filterMap (Fin.cases none some)
 
+@[simp] theorem tailVertices_zero {n : Nat} (vs : List (Fin (n+1))) :
+    tailVertices (0 :: vs) = tailVertices vs := rfl
+
 theorem tailVertices_mem {n : Nat} (v : Fin n) (vs : List (Fin (n+1))) :
     v ∈ tailVertices vs ↔ v.succ ∈ vs := by
   induction vs with
@@ -29,7 +32,7 @@ theorem tailVertices_nodup {n : Nat} (vs : List (Fin (n+1))) (h : vs.Nodup) :
     revert hh
     refine Fin.cases ?_ (fun b => ?_) a
     · intro h
-      simpa [tailVertices] using ih h.2
+      simpa only [tailVertices_zero] using ih h.2
     · intro h
       change (b :: tailVertices rest).Nodup
       exact List.nodup_cons.mpr ⟨fun hm => h.1 ((tailVertices_mem b rest).mp hm), ih h.2⟩
@@ -45,7 +48,8 @@ theorem tailVertices_length {n : Nat} (vs : List (Fin (n+1))) (h : vs.Nodup) :
     · intro h
       have hr := ih h.2
       simp only [h.1, if_false, Nat.add_zero] at hr
-      simpa [tailVertices] using hr
+      change rest.length + 1 = (tailVertices (0 :: rest)).length + 1
+      rw [tailVertices_zero, hr]
     · intro h
       have hr := ih h.2
       simp only [List.length_cons, List.mem_cons, show (0 : Fin (n+1)) ≠ b.succ from Ne.symm (Fin.succ_ne_zero b), false_or]
@@ -68,8 +72,8 @@ theorem labelTotal_consRole {n : Nat} (vs : List (Fin (n+1))) (h : vs.Nodup)
       have hr := ih h.2
       simp only [h.1, if_false, add_zero] at hr
       change add (labelTotal rest (Fin.cases x u) k) (z k x) = _
-      rw [hr]
-      simp [tailVertices]
+      rw [hr, tailVertices_zero]
+      simp
     · intro h
       have hr := ih h.2
       simp only [List.mem_cons, show (0 : Fin (n+1)) ≠ b.succ from Ne.symm (Fin.succ_ne_zero b), false_or]
