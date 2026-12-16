@@ -1,0 +1,94 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Checking ClassificationFinite
+Checking QuadraticGF4
+Checking WitnessExhaustion
+Checking FourWitnesses
+Checking GridInterpolation
+Checking VertexDecomposition
+Checking QuadraticFibers
+Checking LabelSums
+Checking AssignmentTrace
+Checking NeighborHistogram
+Checking EvenVertexBound
+Checking CoordinateAveraging
+Checking ArbitraryEvenVertex
+Checking OriginalDegreeRestriction
+Checking TensorMonomials
+Checking GraphProbes
+Checking MergeRigidity
+Checking TwoCenterWeight
+Checking TwoCenterCounts
+Checking EvenEqualityClassification
+Checking TwoCenterSecond
+Checking HomogeneousWeight
+Checking ResidualGap
+Checking QuadraticRepresentations
+Checking LowWeightShape
+Checking AllGraphBound
+Checking GraphResidual
+Checking ResidualMixed
+Checking OddEquality
+Checking DegreeTwoSecond
+Checking SquareFreePulse
+Checking FourImpossible
+Checking ExactSecond
+Checking SharpExamples
+Checking FiniteBridge
+FiniteBridge.lean:50:31: warning: This simp argument is unused:
+  show (0 : C).val = 0 by rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [roleMass, hh, show (0̵ ̵:̵ ̵C̵)̵.̵v̵a̵l̵ ̵=̵ ̵0̵ ̵b̵y̵ ̵r̵f̵l̵,̵ ̵s̵h̵o̵w̵ ̵(̵1 : C).val = 1 by rfl, show (2 : C).val = 2 by rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiniteBridge.lean:50:60: warning: This simp argument is unused:
+  show (1 : C).val = 1 by rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [roleMass, hh, show (0 : C).val = 0 by rfl, show (1̵ ̵:̵ ̵C̵)̵.̵v̵a̵l̵ ̵=̵ ̵1̵ ̵b̵y̵ ̵r̵f̵l̵,̵ ̵s̵h̵o̵w̵ ̵(̵2 : C).val = 2 by rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiniteBridge.lean:50:89: warning: This simp argument is unused:
+  show (2 : C).val = 2 by rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [roleMass, hh, show (0 : C).val = 0 by rfl, show (1 : C).val = 1 by rfl,̵ ̵s̵h̵o̵w̵ ̵(̵2̵ ̵:̵ ̵C̵)̵.̵v̵a̵l̵ ̵=̵ ̵2̵ ̵b̵y̵ ̵r̵f̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiniteBridge.lean:81:63: warning: This simp argument is unused:
+  sum_append_nat
+
+Hint: Omit it from the simp argument list.
+  simp [Classification.roles, List.map_append, List.map_map, s̵u̵m̵_̵a̵p̵p̵e̵n̵d̵_̵n̵a̵t̵,̵ ̵Function.comp_def, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Checking TableExclusion
+Checking IdentityFour
+Checking EventLogs
+Checking IdentityEquality
+Checking LogPadding
+Checking ExactLogs
+Checking LogCorollaries
+Checking PublishedSolution
+Checking PublishedBridge
+Checking FullArticle
+'ViramelisI.Quadratic.weighted_graph_upper_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.weighted_graph_lower_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.weighted_graph_full_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.winningMasks_count' depends on axioms: [propext]
+'ViramelisI.Quadratic.graph_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.identity_equality_observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.original_second_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.original_second_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.original_small_second_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.k24_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.one_edge_attains_oneThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.weighted_log_upper_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.weighted_log_lower_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.weighted_log_full_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.log_admissible_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.log_original_second_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.log_original_second_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.log_original_small_second_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.log_k24_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ViramelisI.Quadratic.log_one_edge_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
