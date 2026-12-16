@@ -9,21 +9,6 @@ abbrev C := Fin 3
 
 abbrev Edge (V : Type) := V × V
 
-abbrev K := Fin 4
-
-def omegaPow (a : C) : K := ⟨a.val + 1, by omega⟩
-
-def mul (x y : K) : K :=
-  if x.val = 0 ∨ y.val = 0 then 0
-  else omegaPow (⟨(x.val+y.val+1)%3, by omega⟩ : C)
-
-def square (x : K) : K := mul x x
-
-def t (k : C) (g : Option C) : K :=
-  match g with
-  | none => 0
-  | some j => omegaPow (k+k-j)
-
 def gauge (k : C) (g : Option C) (eps : Bool) (x y : C) : Bool :=
   decide (x+y=k) ^^ decide (g = some x) ^^ decide (g = some y) ^^ eps
 
@@ -60,7 +45,7 @@ def SimpleEdges {V : Type} [DecidableEq V] (es : List (Edge V)) : Prop :=
 
 def IsC4OrGaugedP3 {n : Nat} (k : C) (g : Option C) (es : List (Edge (Fin n))) : Prop :=
   ∃ i j : Fin n, i ≠ j ∧ IsTwoCenter i j es ∧
-    ((neighbors i es).length = 2 ∨ ((neighbors i es).length = 1 ∧ square (t k g) ≠ 0))
+    ((neighbors i es).length = 2 ∨ ((neighbors i es).length = 1 ∧ g.isSome = true))
 
 def IsC4 {n : Nat} (es : List (Edge (Fin n))) : Prop :=
   ∃ i j : Fin n, i ≠ j ∧ IsTwoCenter i j es ∧ (neighbors i es).length = 2
@@ -173,6 +158,12 @@ private theorem extrema_eq {n : Nat} (k : C) (g : Option C) (es : List (Edge (Fi
     IsC4OrGaugedP3 k g es = Quadratic.IsC4OrGaugedP3 k g es := by
   unfold IsC4OrGaugedP3 Quadratic.IsC4OrGaugedP3
   simp only [neighbors_eq]
+  have hg : (g.isSome = true) = (Quadratic.square (Quadratic.t k g) ≠ 0) := by
+    apply propext
+    cases g with
+    | none => revert k; decide +kernel
+    | some j => revert k j; decide +kernel
+  rw [hg]
   rfl
 
 private theorem tablewin_eq (m n : Nat) : TableWin m n = Quadratic.TableWin m n := by
