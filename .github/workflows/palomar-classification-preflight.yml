@@ -1,0 +1,19 @@
+name: Palomar classification preflight
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/palomar-classification-preflight.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  classify:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@371b10270cd842146ac1d535cfa756092da526ff
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 371b10270cd842146ac1d535cfa756092da526ff
+      request_id: viraclass001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"classification","comparator_config_path":"classification/comparator.json","authorization_relationship":"I have approval from a responsible author or maintainer"}'
