@@ -1,5 +1,7 @@
 # Three Roles and One Bit
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-19-000020.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000020)
+
 **Viktor Diakin** · [ORCID 0009-0005-9821-6604](https://orcid.org/0009-0005-9821-6604) · [Hexagon 2611.00604v1](https://hexagonmath.org/2611.00604v1) · [CC BY 4.0](LICENSE)
 
 [Read the complete proofs in Solution.lean](Solution.lean) · [Inspect the four statements](Challenge.lean) · [Provenance](formalization.yaml)
